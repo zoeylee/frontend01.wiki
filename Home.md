@@ -45,11 +45,16 @@ Considering this feature is not complicated, so mostly I created feature by Angu
 
 ### UI Flow
 ##### for designer
-Step0.
-![](https://imgur.com/hXPjeJ3)
 Step1.
-![](https://imgur.com/75bxjUs)
+![](https://i.imgur.com/hXPjeJ3.png)
+
 Step2.
-![](https://imgur.com/FdkVuhV)
+![](https://i.imgur.com/75bxjUs.png)
+
 Step3.
-![](https://imgur.com/9XnmHkF)
+![](https://i.imgur.com/FdkVuhV.png)
+
+Step4.
+![](https://i.imgur.com/9XnmHkF.png)
+
+

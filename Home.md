@@ -45,16 +45,26 @@ Considering this feature is not complicated, so mostly I created feature by Angu
 
 ### UI Flow
 ##### for designer
-Step1.
-![](https://i.imgur.com/hXPjeJ3.png)
+* Step 1. display search input field
 
-Step2.
-![](https://i.imgur.com/75bxjUs.png)
+<img src="https://i.imgur.com/hXPjeJ3.png" width="400">
 
-Step3.
-![](https://i.imgur.com/FdkVuhV.png)
+* Step 2. select destination
+  1. display drop-down list
+  2. drop-down list including best trip, area, property
+  3. input field should have autocomplete enabled
 
-Step4.
-![](https://i.imgur.com/9XnmHkF.png)
+<img src="https://i.imgur.com/75bxjUs.png" width="400">
 
+* Step 3.select date
+  1. display calnedar for helping user choosing easily.-- 
+  2. start date should be greater than today 
+
+<img src="https://i.imgur.com/FdkVuhV.png" width="400">
+
+* Step 4. select the number of people and rooms
+  1. button for adding and removing adults, rooms and children
+  2. display the input filed of children's age when the number of children greater than 0
+ 
+<img src="https://i.imgur.com/9XnmHkF.png" width="400">
 
